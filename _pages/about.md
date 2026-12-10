@@ -83,7 +83,7 @@ redirect_from:
   "Instead of trying to produce a program to simulate the adult mind, why not rather try to produce one which simulates the child's? If this were then subjected to an appropriate course of education one would obtain the adult brain."<br>— <em>Alan Turing</em>
 </blockquote>
 
-<!-- Rumi quatrain: hover (or tap) the image to see the English translation -->
+<!-- Rumi quatrain: hover (or tap) the image to see the English translation
 <style>
   .rumi-quatrain {
     position: relative;
@@ -106,6 +106,7 @@ redirect_from:
     bottom: 0;
     left: 0;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     padding: 1em 1.5em;
@@ -121,6 +122,13 @@ redirect_from:
     line-height: 1.7;
     text-align: center;
   }
+  .rumi-quatrain__translation p.rumi-quatrain__credit {
+    margin-top: 1em;
+    font-size: clamp(0.6em, 1.7vw, 0.8em);
+    font-style: normal;
+    line-height: 1.5;
+    opacity: 0.85;
+  }
   .rumi-quatrain:hover .rumi-quatrain__translation,
   .rumi-quatrain:focus .rumi-quatrain__translation {
     opacity: 1;
@@ -132,8 +140,11 @@ redirect_from:
     <p>
       Beyond disbelief and faith, there is a vast expanse;<br>
       In the heart of that open space, our longing dwells.<br>
-      When the mystic arrives there, they lay their head down in surrender&mdash;<br>
+      When the mystic arrives there, they lay their head down in surrender<br>
       Neither disbelief, nor faith, nor even a &ldquo;place&rdquo; exists there
     </p>
+    <p class="rumi-quatrain__credit">
+      The poem is by Jalāl al-Dīn Muḥammad Balkhī (30 September 1207 &ndash; 17 December 1273), commonly known as Rumi.
+    </p>
   </div>
-</div>
+</div> -->
