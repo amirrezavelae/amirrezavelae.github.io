@@ -83,7 +83,57 @@ redirect_from:
   "Instead of trying to produce a program to simulate the adult mind, why not rather try to produce one which simulates the child's? If this were then subjected to an appropriate course of education one would obtain the adult brain."<br>— <em>Alan Turing</em>
 </blockquote>
 
-<div style="display: flex; gap: 16px; margin-top: 40px; justify-content: center; align-items: flex-start">
-  <img src="/images/ukraine.jpg" alt="Oleksandr Matsievskyi" style="width: calc(50% - 8px); height: auto">
-  <img src="/images/Iran.jpg" alt="Iranian flag in Sharif University" style="width: calc(50% - 8px); height: auto">
+<!-- Rumi quatrain: hover (or tap) the image to see the English translation -->
+<style>
+  .rumi-quatrain {
+    position: relative;
+    max-width: 720px;
+    margin: 40px auto 0;
+    border-radius: 6px;
+    overflow: hidden;
+    line-height: 0;
+    cursor: help;
+  }
+  .rumi-quatrain img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .rumi-quatrain__translation {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1em 1.5em;
+    background: rgba(12, 22, 48, 0.85);
+    color: #fdf6e3;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+  }
+  .rumi-quatrain__translation p {
+    margin: 0;
+    font-size: clamp(0.7em, 2.4vw, 1.05em);
+    font-style: italic;
+    line-height: 1.7;
+    text-align: center;
+  }
+  .rumi-quatrain:hover .rumi-quatrain__translation,
+  .rumi-quatrain:focus .rumi-quatrain__translation {
+    opacity: 1;
+  }
+</style>
+<div class="rumi-quatrain" tabindex="0">
+  <img src="/images/Rumi.jpeg" alt="A quatrain by Rumi in Persian calligraphy" width="2720" height="1530" loading="lazy">
+  <div class="rumi-quatrain__translation">
+    <p>
+      Beyond disbelief and faith, there is a vast expanse;<br>
+      In the heart of that open space, our longing dwells.<br>
+      When the mystic arrives there, they lay their head down in surrender&mdash;<br>
+      Neither disbelief, nor faith, nor even a &ldquo;place&rdquo; exists there
+    </p>
+  </div>
 </div>
